@@ -149,7 +149,9 @@ finish within 5 ms of simulated time.
 
 ## What was verified
 
-Run on Icarus Verilog 11.0 with the testbench above:
+**Verified on:** Icarus Verilog 11.0 (stable), Linux x86-64, 13 December 2026.
+
+Full run of the testbench above:
 
 ```
 ok  : sent 0x55, received 0x55
